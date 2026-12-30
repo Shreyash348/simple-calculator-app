@@ -24,6 +24,32 @@ Java, Android Studio, Android XML
 
 - Beginner practice project.
 
+## Project Details
+
+| Field | Details |
+|---|---|
+| Project type | Side Project - Self Learning |
+| Platform | Android |
+| Language | Java (1 files) |
+| Package | `com.example.simplecalculator` |
+| Min SDK / Target SDK / Compile SDK | 24 / 36 / — |
+| Permissions | None |
+
+## Key Screens / Activities
+
+- MainActivity - two inputs, 4 operations, result display
+
+## Highlights
+
+- Empty-input toast validation and divide-by-zero guard - beginner-friendly code
+
+## Screenshots & Activity Pages
+
+![Activity page 1](docs/screenshots/screen-1.png)
+
+Activity-page screenshot(s) from running the app on an emulator.
+
+
 ## Author
 **Shreyash Patil** - Android Developer (Java / Kotlin), B.E. Information Technology student.
 GitHub: [@Shreyash348](https://github.com/Shreyash348) - Email: patilshreyash0701@gmail.com
